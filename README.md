@@ -10,32 +10,47 @@
  4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
  
  ## PROCEDURE
- 1.	Open new file and then select sketch icon.
- 2.	Select the plane for sketching. 
- 3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
+ 1.	 Draw center line vertically and horizontally with respect to the origin.
+<img width="338" height="432" alt="image" src="https://github.com/user-attachments/assets/5c3c2321-9a07-4d86-ba90-80de4a7d94d0" />
+
+ 2.	 Draw three concentric circles with respect to the mid point of diameter 32mm ,42 mm
+,64mm.
+<img width="260" height="431" alt="image" src="https://github.com/user-attachments/assets/50a90a18-2baf-47cb-90d9-1d389bc64018" />
+
+
+ 3.	Draw a line above the circle with 42mm to 64mm and mirror it and then it has a
+dimension distance of 6mm.
+
+
+ 4.Add circular pattern for those lines of 6 faces and trim the appropriate part to be
+removed.
  
- ![image](https://user-images.githubusercontent.com/113594316/198232594-2187c1c1-4e85-437f-99f7-263bb1a3e968.png)
- 4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+ 5.	Draw a circle of 80mm with respect to the origin and another two concentric circles
+30mm and 40mm making the distance of their midpoint and origin as 60mm.
+<img width="248" height="320" alt="image" src="https://github.com/user-attachments/assets/ba87752c-bae4-4fec-ae7e-6b7ae173e729" />
+
  
- ![image](https://user-images.githubusercontent.com/113594316/198232771-48e6582d-4410-430a-a9d4-70e400255580.png)
- 
- 5.	Use inspect feature to measure the dimensions of sketch.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198232845-1608e574-732c-44b2-9921-39e920b70e2e.png)
- 
- 6.	After finishing the sketch use finish sketch option to finalize the sketch.
- ![image](https://user-images.githubusercontent.com/113594316/198232907-8275f39c-9031-4cf4-b0c4-8eb568e477ab.png)
- 7.	After finishing the sketch switch to drawing mode to plot the sketch in ISO standard
- 
- ![image](https://user-images.githubusercontent.com/113594316/198232997-7172a35b-79a2-45e4-88a3-5e741b4d90ce.png)
- 
- ![image](https://user-images.githubusercontent.com/113594316/198233011-28615257-fc2b-4c81-852a-49722c948e07.png)
- 
+ 6.Draw two concentric circles of diameter 30mm and 42mm making the distance from its
+midpoint and origin 50mm and giving dimension to the other circle of 20mm.
+
+ 7.	Draw a slanting line and make tangent with the outer circle.
+ 8.Trim the excess part of the diagram. select the parts to be mirrored and mirror them.
+<img width="237" height="387" alt="image" src="https://github.com/user-attachments/assets/3d63f3de-e17e-4ee2-9380-61b040b419b9" />
+
+9. Finish the sketch and extrude the diagram of dimension -20mm.
+   <img width="262" height="102" alt="Screenshot 2026-11-30 161433" src="https://github.com/user-attachments/assets/17eb7cf3-2115-43f5-ab06-6eaa38c6cbd3" />
+
+10.Select design then drawing from design and place the front view ,top view, side view and
+isometric view . assign the dimension to it.
+<img width="395" height="762" alt="image" src="https://github.com/user-attachments/assets/1fc7f853-78af-4d87-b267-459365229818" />
+
  
  ## SKETCH
- ![image](https://user-images.githubusercontent.com/113594316/198233336-dd9f5c19-481b-486a-928a-99c32a732f89.png)
+<img width="923" height="622" alt="Screenshot 2026-10-15 115137" src="https://github.com/user-attachments/assets/dcd7d157-0859-400b-ac7b-fafc82c8870a" />
 
  ## OUTPUT
+ <img width="1026" height="722" alt="Screenshot 2026-10-15 115338" src="https://github.com/user-attachments/assets/a40ca311-dee8-4332-9b9c-a1c6c2fb68f9" />
+
  
  
  ## RESULT
