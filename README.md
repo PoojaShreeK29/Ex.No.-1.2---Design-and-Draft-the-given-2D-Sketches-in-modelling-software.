@@ -37,7 +37,7 @@ midpoint and origin 50mm and giving dimension to the other circle of 20mm.
  8.Trim the excess part of the diagram. select the parts to be mirrored and mirror them.
 <img width="237" height="387" alt="image" src="https://github.com/user-attachments/assets/3d63f3de-e17e-4ee2-9380-61b040b419b9" />
 
-9. Finish the sketch and extrude the diagram of dimension -20mm.
+9. Finish the sketch and extrude the diagram of dimension -20mm.<br><br>
    <img width="262" height="102" alt="Screenshot 2026-11-30 161433" src="https://github.com/user-attachments/assets/17eb7cf3-2115-43f5-ab06-6eaa38c6cbd3" />
 
 10.Select design then drawing from design and place the front view ,top view, side view and
